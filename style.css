@@ -139,13 +139,6 @@ main{
     margin: 20px 0;
 }
 
-.banner img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 12px;
-}
-
 .small-banners {
     display: flex;
     gap: 15px;
@@ -429,13 +422,13 @@ footer p {
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .hero h1 {
+  /* .hero h1 {
     font-size: 32px;
   }
 
   .hero-image {
     display: none;
-  }
+  } */
 }
 
 @media (max-width: 550px) {
@@ -486,131 +479,4 @@ footer p {
 .footer-links a:hover {
     color: #086d19;
 }
-}
-/* =======
-html{
-    scroll-behavior:smooth;
-}
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Inter',sans-serif;
-}
-
-body {
-  background-color: #f8f8f8;
-  color: #1f1f1f;
-}
-
-/* Navbar */
-/* .navbar {
-    width: 100%;
-    height: 80px;
-    background: #fff;
-    display: flex;
-    align-items: center;
-    padding: 0 20px;
-    border-bottom: 1px solid #eaeaea;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 1px 5px rgba(0,0,0,.05);
-}
-
-.logo{
-    margin-right:16px;
-}
-
-.logo img {
-    width: 115px;
-    display: block;
-}
-
-footer span {
-    color: #48a800;
-}
-
-.delivery{
-    margin-right:24px;
-}
-
-.delivery h3 {
-    font-size: 18px;
-    font-weight: 700;
-    color: #1f1f1f;
-    line-height: 1.2;
-}
-
-.delivery p {
-    font-size: 13px;
-    color: #666;
-    font-weight: 500;
-    margin-top: 3px;
-}
-
-.search-box {
-    flex: 1;
-    /* max-width: 650px; */
-    height: 46px;
-    background: #f8f8f8;
-    border: 1px solid #e5e5e5;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    padding: 0 18px;
-    /* gap: 12px; */
-    margin-right: 20px;
-}
-
-.search-box input {
-  border: none;
-  outline: none;
-  background: transparent;
-  width: 100%;
-  font-size: 15px;
-}
-
-.login-btn {
-  border: none;
-  background: none;
-  font-size: 16px;
-  font-weight: 500;
-  margin-right: 20px;
-  cursor: pointer;
-}
-
-.cart-btn {
-    background: #0c831f;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    padding: 12px 18px;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-}
-
-.login-btn:hover {
-    color: #0c831f;
-}
-
-.cart-btn:hover {
-    background: #086d19;
-}
-
-.search-box i{
-    color:#777;
-    font-size:14px;
-    margin-right:10px;
-}
-
-.search-box:hover {
-    border-color: #0c831f;
-}
-
-.search-box:focus-within {
-    border-color: #0c831f;
-    box-shadow: 0 0 0 3px rgba(12,131,31,.15);
 }
